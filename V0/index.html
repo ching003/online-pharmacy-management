@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaCare - Nhà thuốc trực tuyến uy tín</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00b18f',
+                        'primary-dark': '#009a7b',
+                        'primary-light': '#e6f7f4',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <h1>PharmaCare</h1>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="products.html">Sản phẩm</a></li>
+                        <li><a href="categories.html">Danh mục</a></li>
+                        <li><a href="promotions.html">Khuyến mãi</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-btn">Đăng nhập</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <div class="mobile-search">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <ul>
+                    <li><a href="products.html">Sản phẩm</a></li>
+                    <li><a href="categories.html">Danh mục</a></li>
+                    <li><a href="promotions.html">Khuyến mãi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="login.html">Đăng nhập</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section class="hero-banner">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2>Chăm sóc sức khỏe mỗi ngày</h2>
+                        <p>Mua thuốc và thực phẩm chức năng chính hãng với giá tốt nhất. Giao hàng nhanh chóng, đảm bảo chất lượng.</p>
+                        <div class="hero-buttons">
+                            <a href="products.html" class="btn btn-primary">Mua ngay</a>
+                            <a href="#" class="btn btn-outline">Tìm hiểu thêm</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/hero-image.jpg" alt="Chăm sóc sức khỏe">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Bar Overlay -->
+        <section class="search-overlay">
+            <div class="container">
+                <div class="search-form">
+                    <div class="search-input">
+                        <input type="text" placeholder="Tìm kiếm thuốc theo tên...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="search-category">
+                        <select>
+                            <option value="">Tất cả danh mục</option>
+                            <option value="1">Thuốc kê đơn</option>
+                            <option value="2">Thuốc không kê đơn</option>
+                            <option value="3">Thực phẩm chức năng</option>
+                            <option value="4">Dụng cụ y tế</option>
+                            <option value="5">Chăm sóc cá nhân</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary">Tìm kiếm</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Danh mục sản phẩm</h2>
+                <div class="category-grid">
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-prescription-bottle-alt"></i>
+                        </div>
+                        <span>Thuốc kê đơn</span>
+                    </a>
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <span>Thuốc không kê đơn</span>
+                    </a>
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <span>Thực phẩm chức năng</span>
+                    </a>
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-briefcase-medical"></i>
+                        </div>
+                        <span>Dụng cụ y tế</span>
+                    </a>
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span>Chăm sóc cá nhân</span>
+                    </a>
+                    <a href="#" class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span>Vitamin & Khoáng chất</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotion Banner -->
+        <section class="promotion-banner">
+            <div class="container">
+                <div class="promotion-content">
+                    <div class="promotion-text">
+                        <h2>Khuyến mãi đặc biệt tháng 5</h2>
+                        <p>Giảm giá đến 30% cho các sản phẩm vitamin và thực phẩm chức năng. Chỉ áp dụng đến hết ngày 31/05/2025.</p>
+                        <a href="#" class="btn btn-light">Xem ngay</a>
+                    </div>
+                    <div class="promotion-image">
+                        <img src="images/promotion-banner.jpg" alt="Khuyến mãi đặc biệt">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sản phẩm nổi bật</h2>
+                    <a href="products.html" class="view-all">Xem tất cả</a>
+                </div>
+                <div class="product-grid" id="featuredProducts">
+                    <!-- Products will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offer -->
+        <section class="special-offer">
+            <div class="container">
+                <div class="offer-content">
+                    <div class="offer-text">
+                        <h2>Ưu đãi đặc biệt</h2>
+                        <p>Giảm 20% cho đơn hàng đầu tiên khi đăng ký thành viên mới</p>
+                        <a href="register.html" class="btn btn-primary">Đăng ký ngay</a>
+                    </div>
+                    <div class="offer-image">
+                        <img src="images/special-offer.jpg" alt="Ưu đãi đặc biệt">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose-us">
+            <div class="container">
+                <h2 class="section-title text-center">Tại sao chọn chúng tôi?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Sản phẩm chính hãng</h3>
+                        <p>Cam kết 100% sản phẩm chính hãng, nguồn gốc rõ ràng</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3>Giao hàng nhanh chóng</h3>
+                        <p>Giao hàng trong vòng 2 giờ đối với khu vực nội thành</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Tư vấn chuyên môn</h3>
+                        <p>Đội ngũ dược sĩ tư vấn miễn phí 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PharmaCare</h3>
+                    <p>Nhà thuốc trực tuyến uy tín, cung cấp các sản phẩm chăm sóc sức khỏe chất lượng cao.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Thông tin</h3>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Tài khoản</h3>
+                    <ul>
+                        <li><a href="login.html">Đăng nhập</a></li>
+                        <li><a href="register.html">Đăng ký</a></li>
+                        <li><a href="profile.html">Tài khoản của tôi</a></li>
+                        <li><a href="orders.html">Lịch sử đơn hàng</a></li>
+                        <li><a href="wishlist.html">Danh sách yêu thích</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên hệ</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh</li>
+                        <li><i class="fas fa-phone"></i> Hotline: 1800-6789</li>
+                        <li><i class="fas fa-envelope"></i> Email: info@pharmacare.com</li>
+                        <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 22:00, Thứ 2 - Chủ nhật</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PharmaCare. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Add to cart functionality
+        const addToCartButtons = document.querySelectorAll('.add-to-cart');
+        
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                // Add product to cart logic would go here
+                alert('Sản phẩm đã được thêm vào giỏ hàng!');
+            });
+        });
+    </script>
+</body>
+</html>

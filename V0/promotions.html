@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khuyến mãi - PharmaCare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/promotions.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00b18f',
+                        'primary-dark': '#009a7b',
+                        'primary-light': '#e6f7f4',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <h1>PharmaCare</h1>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="products.html">Sản phẩm</a></li>
+                        <li><a href="categories.html">Danh mục</a></li>
+                        <li><a href="promotions.html" class="active">Khuyến mãi</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-btn">Đăng nhập</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <div class="mobile-search">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <ul>
+                    <li><a href="products.html">Sản phẩm</a></li>
+                    <li><a href="categories.html">Danh mục</a></li>
+                    <li><a href="promotions.html" class="active">Khuyến mãi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="login.html">Đăng nhập</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Khuyến mãi</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Trang chủ</a>
+                    <span>/</span>
+                    <span>Khuyến mãi</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions Slider -->
+        <section class="promotions-slider">
+            <div class="container">
+                <div class="slider-container">
+                    <div class="slider-wrapper" id="promotionsSlider">
+                        <div class="slider-item active">
+                            <img src="images/promotion-1.jpg" alt="Khuyến mãi tháng 5">
+                            <div class="slider-content">
+                                <h2>Khuyến mãi đặc biệt tháng 5</h2>
+                                <p>Giảm giá đến 30% cho các sản phẩm vitamin và thực phẩm chức năng</p>
+                                <a href="#" class="btn btn-light">Xem ngay</a>
+                            </div>
+                        </div>
+                        <div class="slider-item">
+                            <img src="images/promotion-2.jpg" alt="Ưu đãi thành viên mới">
+                            <div class="slider-content">
+                                <h2>Ưu đãi thành viên mới</h2>
+                                <p>Giảm 20% cho đơn hàng đầu tiên khi đăng ký thành viên mới</p>
+                                <a href="register.html" class="btn btn-light">Đăng ký ngay</a>
+                            </div>
+                        </div>
+                        <div class="slider-item">
+                            <img src="images/promotion-3.jpg" alt="Combo sức khỏe">
+                            <div class="slider-content">
+                                <h2>Combo sức khỏe toàn diện</h2>
+                                <p>Mua 2 tặng 1 cho các sản phẩm thuộc danh mục chăm sóc sức khỏe</p>
+                                <a href="#" class="btn btn-light">Khám phá ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-control prev" id="sliderPrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-control next" id="sliderNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="slider-indicators" id="sliderIndicators">
+                        <button class="indicator active" data-index="0"></button>
+                        <button class="indicator" data-index="1"></button>
+                        <button class="indicator" data-index="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Promotions -->
+        <section class="current-promotions">
+            <div class="container">
+                <h2 class="section-title">Khuyến mãi hiện hành</h2>
+                <div class="promotions-grid">
+                    <div class="promotion-card">
+                        <div class="promotion-image">
+                            <img src="images/promotion-card-1.jpg" alt="Giảm giá vitamin">
+                            <div class="promotion-badge">-30%</div>
+                        </div>
+                        <div class="promotion-info">
+                            <h3 class="promotion-title">Giảm giá vitamin và thực phẩm chức năng</h3>
+                            <div class="promotion-period">
+                                <i class="far fa-calendar-alt"></i>
+                                <span>01/05/2025 - 31/05/2025</span>
+                            </div>
+                            <p class="promotion-description">Giảm giá đến 30% cho các sản phẩm vitamin và thực phẩm chức năng. Áp dụng cho tất cả các sản phẩm thuộc danh mục.</p>
+                            <a href="#" class="btn btn-primary">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="promotion-card">
+                        <div class="promotion-image">
+                            <img src="images/promotion-card-2.jpg" alt="Mua 2 tặng 1">
+                            <div class="promotion-badge">Mua 2 tặng 1</div>
+                        </div>
+                        <div class="promotion-info">
+                            <h3 class="promotion-title">Mua 2 tặng 1 sản phẩm chăm sóc da</h3>
+                            <div class="promotion-period">
+                                <i class="far fa-calendar-alt"></i>
+                                <span>15/05/2025 - 15/06/2025</span>
+                            </div>
+                            <p class="promotion-description">Khi mua 2 sản phẩm bất kỳ thuộc danh mục chăm sóc da, bạn sẽ được tặng 1 sản phẩm có giá trị thấp nhất.</p>
+                            <a href="#" class="btn btn-primary">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="promotion-card">
+                        <div class="promotion-image">
+                            <img src="images/promotion-card-3.jpg" alt="Freeship">
+                            <div class="promotion-badge">Freeship</div>
+                        </div>
+                        <div class="promotion-info">
+                            <h3 class="promotion-title">Miễn phí vận chuyển toàn quốc</h3>
+                            <div class="promotion-period">
+                                <i class="far fa-calendar-alt"></i>
+                                <span>01/05/2025 - 30/06/2025</span>
+                            </div>
+                            <p class="promotion-description">Miễn phí vận chuyển toàn quốc cho đơn hàng từ 300.000₫. Áp dụng cho tất cả các sản phẩm.</p>
+                            <a href="#" class="btn btn-primary">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="promotion-card">
+                        <div class="promotion-image">
+                            <img src="images/promotion-card-4.

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm - PharmaCare</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+
+<body class="bg-light">
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center py-3">
+        <!-- Logo -->
+        <a href="index.html" class="text-decoration-none">
+          <h1 class="h4 mb-0">PharmaCare</h1>
+        </a>
+
+        <!-- Search Bar -->
+        <div class="d-flex align-items-center flex-grow-1 mx-4">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+            <button class="btn btn-primary" type="submit"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="d-none d-lg-block">
+          <ul class="nav mb-0">
+            <li class="nav-item"><a href="products.html" class="nav-link active">Sản phẩm</a></li>
+            <li class="nav-item"><a href="categories.html" class="nav-link">Danh mục</a></li>
+            <li class="nav-item"><a href="promotions.html" class="nav-link">Khuyến mãi</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <!-- User Actions -->
+        <div class="d-flex align-items-center">
+          <a href="cart.html" class="btn btn-link position-relative me-3">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+          </a>
+          <a href="login.html" class="btn btn-outline-primary me-2">Đăng nhập</a>
+          <button class="btn btn-outline-secondary d-lg-none" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="d-lg-none collapse" id="mobileMenu">
+        <div class="py-3">
+          <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Tìm kiếm...">
+            <button class="btn btn-primary" type="submit"><i class="fas fa-search"></i></button>
+          </div>
+          <ul class="nav flex-column">
+            <li class="nav-item"><a href="products.html" class="nav-link active">Sản phẩm</a></li>
+            <li class="nav-item"><a href="categories.html" class="nav-link">Danh mục</a></li>
+            <li class="nav-item"><a href="promotions.html" class="nav-link">Khuyến mãi</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Liên hệ</a></li>
+            <li class="nav-item"><a href="login.html" class="nav-link">Đăng nhập</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="bg-primary text-white py-4">
+      <div class="container">
+        <h1 class="h3 mb-2">Sản phẩm</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-white">Trang chủ</a></li>
+            <li class="breadcrumb-item active text-white" aria-current="page">Sản phẩm</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row">
+          <!-- Sidebar Filters -->
+          <div class="col-lg-3">
+            <div class="card mb-4">
+              <div class="card-body">
+                <h3 class="h5 mb-3">Danh mục sản phẩm</h3>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="category1" checked>
+                  <label class="form-check-label" for="category1">
+                    Thuốc giảm đau, hạ sốt <span class="text-muted">(24)</span>
+                  </label>
+                </div>
+                <!-- Add more category checkboxes -->
+              </div>
+            </div>
+
+            <div class="card mb-4">
+              <div class="card-body">
+                <h3 class="h5 mb-3">Thương hiệu</h3>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="brand1" checked>
+                  <label class="form-check-label" for="brand1">
+                    Dược Hậu Giang <span class="text-muted">(32)</span>
+                  </label>
+                </div>
+                <!-- Add more brand checkboxes -->
+              </div>
+            </div>
+
+            <div class="card mb-4">
+              <div class="card-body">
+                <h3 class="h5 mb-3">Giá</h3>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="price1">
+                  <label class="form-check-label" for="price1">
+                    Dưới 50.000₫ <span class="text-muted">(42)</span>
+                  </label>
+                </div>
+                <!-- Add more price checkboxes -->
+              </div>
+            </div>
+
+            <div class="card mb-4">
+              <div class="card-body">
+                <h3 class="h5 mb-3">Đánh giá</h3>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="rating5" checked>
+                  <label class="form-check-label" for="rating5">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <span class="text-muted">(86)</span>
+                  </label>
+                </div>
+                <!-- Add more rating checkboxes -->
+              </div>
+            </div>
+
+            <div class="d-grid gap-2">
+              <button class="btn btn-primary">Áp dụng</button>
+              <button class="btn btn-outline-secondary">Đặt lại</button>
+            </div>
+          </div>
+
+          <!-- Products Content -->
+          <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <div class="text-muted">Hiển thị 1-12 của 24 sản phẩm</div>
+              <div class="d-flex align-items-center">
+                <label class="me-2">Sắp xếp theo:</label>
+                <select class="form-select form-select-sm" style="width: auto;">
+                  <option value="popularity">Phổ biến nhất</option>
+                  <option value="newest">Mới nhất</option>
+                  <option value="price-asc">Giá: Thấp đến cao</option>
+                  <option value="price-desc">Giá: Cao đến thấp</option>
+                  <option value="rating">Đánh giá</option>
+                </select>
+                <div class="btn-group ms-3">
+                  <button class="btn btn-outline-secondary active"><i class="fas fa-th-large"></i></button>
+                  <button class="btn btn-outline-secondary"><i class="fas fa-list"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark">
+                  Thuốc giảm đau, hạ sốt
+                  <button type="button" class="btn-close btn-close-white ms-2" aria-label="Close"></button>
+                </span>
+                <!-- Add more filter tags -->
+              </div>
+            </div>
+
+            <div class="row g-4" id="productsGrid">
+              <!-- Products will be loaded dynamically -->
+            </div>
+
+            <nav class="mt-4">
+              <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                  <a class="page-link" href="#" aria-label="Previous">
+                    <i class="fas fa-chevron-left"></i>
+                  </a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item disabled"><a class="page-link" href="#">...</a></li>
+                <li class="page-item"><a class="page-link" href="#">8</a></li>
+                <li class="page-item">
+                  <a class="page-link" href="#" aria-label="Next">
+                    <i class="fas fa-chevron-right"></i>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3">
+          <h3 class="h5 mb-3">PharmaCare</h3>
+          <p class="text-muted">Nhà thuốc trực tuyến uy tín, cung cấp các sản phẩm chăm sóc sức khỏe chất lượng cao.</p>
+          <div class="d-flex gap-3">
+            <a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="h5 mb-3">Thông tin</h3>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-muted text-decoration-none">Về chúng tôi</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Chính sách bảo mật</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Điều khoản sử dụng</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Chính sách đổi trả</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Phương thức thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="h5 mb-3">Tài khoản</h3>
+          <ul class="list-unstyled">
+            <li><a href="login.html" class="text-muted text-decoration-none">Đăng nhập</a></li>
+            <li><a href="register.html" class="text-muted text-decoration-none">Đăng ký</a></li>
+            <li><a href="profile.html" class="text-muted text-decoration-none">Tài khoản của tôi</a></li>
+            <li><a href="orders.html" class="text-muted text-decoration-none">Lịch sử đơn hàng</a></li>
+            <li><a href="wishlist.html" class="text-muted text-decoration-none">Danh sách yêu thích</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h3 class="h5 mb-3">Liên hệ</h3>
+          <ul class="list-unstyled text-muted">
+            <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí
+              Minh</li>
+            <li class="mb-2"><i class="fas fa-phone me-2"></i> Hotline: 1800-6789</li>
+            <li class="mb-2"><i class="fas fa-envelope me-2"></i> Email: info@pharmacare.com</li>
+            <li><i class="fas fa-clock me-2"></i> Giờ làm việc: 8:00 - 22:00, Thứ 2 - Chủ nhật</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="text-center text-muted">
+        <p class="mb-0">&copy; 2025 PharmaCare. Tất cả các quyền được bảo lưu.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTop" class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle"
+    style="width: 40px; height: 40px;">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+
+</html>

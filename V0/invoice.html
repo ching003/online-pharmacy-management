@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hóa đơn #PH12345 - PharmaCare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/invoice.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <h1>PharmaCare</h1>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="products.html">Sản phẩm</a></li>
+                        <li><a href="categories.html">Danh mục</a></li>
+                        <li><a href="promotions.html">Khuyến mãi</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="profile.html" class="login-btn">Tài khoản</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <div class="mobile-search">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <ul>
+                    <li><a href="products.html">Sản phẩm</a></li>
+                    <li><a href="categories.html">Danh mục</a></li>
+                    <li><a href="promotions.html">Khuyến mãi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="profile.html">Tài khoản</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Hóa đơn</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Trang chủ</a>
+                    <span>/</span>
+                    <a href="profile.html">Tài khoản</a>
+                    <span>/</span>
+                    <a href="orders.html">Đơn hàng của tôi</a>
+                    <span>/</span>
+                    <a href="order-detail.html">Chi tiết đơn hàng #PH12345</a>
+                    <span>/</span>
+                    <span>Hóa đơn</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Invoice Section -->
+        <section class="invoice-section">
+            <div class="container">
+                <div class="invoice-actions">
+                    <button class="btn btn-outline" onclick="window.print()"><i class="fas fa-print"></i> In hóa đơn</button>
+                    <button class="btn btn-primary"><i class="fas fa-download"></i> Tải PDF</button>
+                </div>
+                <div class="invoice-container">
+                    <div class="invoice-header">
+                        <div class="invoice-logo">
+                            <h2>PharmaCare</h2>
+                        </div>
+                        <div class="invoice-info">
+                            <h2>HÓA ĐƠN</h2>
+                            <p><strong>Số hóa đơn:</strong> #PH12345</p>
+                            <p><strong>Ngày:</strong> 15/05/2025</p>
+                        </div>
+                    </div>
+                    <div class="invoice-addresses">
+                        <div class="company-address">
+                            <h3>Nhà thuốc PharmaCare</h3>
+                            <p>123 Đường Nguyễn Văn Linh</p>
+                            <p>Quận 7, TP. Hồ Chí Minh</p>
+                            <p>Điện thoại: 1800-6789</p>
+                            <p>Email: info@pharmacare.com</p>
+                        </div>
+                        <div class="customer-address">
+                            <h3>Thông tin khách hàng</h3>
+                            <p><strong>Nguyễn Văn A</strong></p>
+                            <p>123 Đường Nguyễn Văn Linh, Phường Tân Phong</p>
+                            <p>Quận 7, TP. Hồ Chí Minh</p>
+                            <p>Điện thoại: 0901234567</p>
+                            <p>Email: nguyenvana@example.com</p>
+                        </div>
+                    </div>
+                    <div class="invoice-details">
+                        <table class="invoice-table">
+                            <thead>
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Sản phẩm</th>
+                                    <th>Đơn giá</th>
+                                    <th>Số lượng</th>
+                                    <th>Thành tiền</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>
+                                        <div class="product-info">
+                                            <span class="product-name">Paracetamol 500mg</span>
+                                            <span class="product-desc">Thuốc giảm đau, hạ sốt</span>
+                                        </div>
+                                    </td>
+                                    <td>31,500₫</td>
+                                    <td>2</td>
+                                    <td>63,000₫</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>
+                                        <div class="product-info">
+                                            <span class="product-name">Vitamin C 1000mg</span>
+                                            <span class="product-desc">Tăng cường miễn dịch</span>
+                                        </div>
+                                    </td>
+                                    <td>120,000₫</td>
+                                    <td>1</td>
+                                    <td>120,000₫</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>
+                                        <div class="product-info">
+                                            <span class="product-name">Probiotics</span>
+                                            <span class="product-desc">Hỗ trợ tiêu hóa</span>
+                                        </div>
+                                    </td>
+                                    <td>212,500₫</td>
+                                    <td>1</td>
+                                    <td>212,500₫</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="invoice-summary">
+                        <div class="summary-row">
+                            <span>Tạm tính:</span>
+                            <span>395,500₫</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Phí vận chuyển:</span>
+                            <span>30,000₫</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Giảm giá:</span>
+                            <span>-30,000₫</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Tổng cộng:</span>
+                            <span>395,500₫</span>
+                        </div>
+                    </div>
+                    <div class="invoice-footer">
+                        <div class="payment-info">
+                            <h3>Thông tin thanh toán</h3>
+                            <p><strong>Phương thức thanh toán:</strong> Thanh toán khi nhận hàng (COD)</p>
+                        </div>
+                        <div class="invoice-notes">
+                            <p>Cảm ơn quý khách đã mua hàng tại PharmaCare!</p>
+                            <p>Nếu có bất kỳ thắc mắc nào, vui lòng liên hệ với chúng tôi qua số điện thoại 1800-6789 hoặc email info@pharmacare.com.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Same as index.html) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PharmaCare</h3>
+                    <p>Nhà thuốc trực tuyến uy tín, cung cấp các sản phẩm chăm sóc sức khỏe chất lượng cao.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Thông tin</h3>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Tài khoản</h3>
+                    <ul>
+                        <li><a href="login.html">Đăng nhập</a></li>
+                        <li><a href="register.html">Đăng ký</a></li>
+                        <li><a href="profile.html">Tài khoản của tôi</a></li>
+                        <li><a href="orders.html">Lịch sử đơn hàng</a></li>
+                        <li><a href="wishlist.html">Danh sách yêu thích</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên hệ</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh</li>
+                        <li><i class="fas fa-phone"></i> Hotline: 1800-6789</li>
+                        <li><i class="fas fa-envelope"></i> Email: info@pharmacare.com</li>
+                        <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 22:00, Thứ 2 - Chủ nhật</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PharmaCare. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

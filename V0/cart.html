@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - PharmaCare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <h1>PharmaCare</h1>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="products.html">Sản phẩm</a></li>
+                        <li><a href="categories.html">Danh mục</a></li>
+                        <li><a href="promotions.html">Khuyến mãi</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="cart.html" class="cart-icon active">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <a href="login.html" class="login-btn">Đăng nhập</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <div class="mobile-search">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <ul>
+                    <li><a href="products.html">Sản phẩm</a></li>
+                    <li><a href="categories.html">Danh mục</a></li>
+                    <li><a href="promotions.html">Khuyến mãi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="login.html">Đăng nhập</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Giỏ hàng</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Trang chủ</a>
+                    <span>/</span>
+                    <span>Giỏ hàng</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Section -->
+        <section class="cart-section">
+            <div class="container">
+                <div class="cart-container">
+                    <!-- Cart Items -->
+                    <div class="cart-items">
+                        <div class="cart-header">
+                            <div class="cart-row">
+                                <div class="cart-col product-col">Sản phẩm</div>
+                                <div class="cart-col price-col">Đơn giá</div>
+                                <div class="cart-col quantity-col">Số lượng</div>
+                                <div class="cart-col total-col">Thành tiền</div>
+                                <div class="cart-col action-col"></div>
+                            </div>
+                        </div>
+                        <div class="cart-body" id="cartItems">
+                            <!-- Cart items will be loaded dynamically -->
+                            <div class="cart-row">
+                                <div class="cart-col product-col">
+                                    <div class="product-info">
+                                        <img src="images/product-1.jpg" alt="Paracetamol 500mg">
+                                        <div>
+                                            <h3>Paracetamol 500mg</h3>
+                                            <p>Thuốc giảm đau, hạ sốt</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cart-col price-col">31,500₫</div>
+                                <div class="cart-col quantity-col">
+                                    <div class="quantity-control">
+                                        <button class="quantity-btn minus">-</button>
+                                        <input type="number" value="2" min="1" class="quantity-input">
+                                        <button class="quantity-btn plus">+</button>
+                                    </div>
+                                </div>
+                                <div class="cart-col total-col">63,000₫</div>
+                                <div class="cart-col action-col">
+                                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                            <div class="cart-row">
+                                <div class="cart-col product-col">
+                                    <div class="product-info">
+                                        <img src="images/product-2.jpg" alt="Vitamin C 1000mg">
+                                        <div>
+                                            <h3>Vitamin C 1000mg</h3>
+                                            <p>Tăng cường miễn dịch</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cart-col price-col">120,000₫</div>
+                                <div class="cart-col quantity-col">
+                                    <div class="quantity-control">
+                                        <button class="quantity-btn minus">-</button>
+                                        <input type="number" value="1" min="1" class="quantity-input">
+                                        <button class="quantity-btn plus">+</button>
+                                    </div>
+                                </div>
+                                <div class="cart-col total-col">120,000₫</div>
+                                <div class="cart-col action-col">
+                                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                            <div class="cart-row">
+                                <div class="cart-col product-col">
+                                    <div class="product-info">
+                                        <img src="images/product-3.jpg" alt="Probiotics">
+                                        <div>
+                                            <h3>Probiotics</h3>
+                                            <p>Hỗ trợ tiêu hóa</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cart-col price-col">212,500₫</div>
+                                <div class="cart-col quantity-col">
+                                    <div class="quantity-control">
+                                        <button class="quantity-btn minus">-</button>
+                                        <input type="number" value="1" min="1" class="quantity-input">
+                                        <button class="quantity-btn plus">+</button>
+                                    </div>
+                                </div>
+                                <div class="cart-col total-col">212,500₫</div>
+                                <div class="cart-col action-col">
+                                    <button class="remove-btn"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="cart-summary">
+                        <h2>Tổng giỏ hàng</h2>
+                        <div class="summary-row">
+                            <span>Tạm tính</span>
+                            <span>395,500₫</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Phí vận chuyển</span>
+                            <span>30,000₫</span>
+                        </div>
+                        <div class="summary-row discount">
+                            <span>Giảm giá</span>
+                            <span>-30,000₫</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Tổng cộng</span>
+                            <span>395,500₫</span>
+                        </div>
+                        <div class="coupon-form">
+                            <input type="text" placeholder="Nhập mã giảm giá">
+                            <button class="btn btn-outline">Áp dụng</button>
+                        </div>
+                        <a href="checkout.html" class="btn btn-primary btn-block">Tiến hành thanh toán</a>
+                        <a href="products.html" class="btn btn-outline btn-block">Tiếp tục mua hàng</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products -->
+        <section class="related-products">
+            <div class="container">
+                <h2 class="section-title">Có thể bạn cũng thích</h2>
+                <div class="product-grid" id="relatedProducts">
+                    <!-- Products will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Same as index.html) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PharmaCare</h3>
+                    <p>Nhà thuốc trực tuyến uy tín, cung cấp các sản phẩm chăm sóc sức khỏe chất lượng cao.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Thông tin</h3>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Tài khoản</h3>
+                    <ul>
+                        <li><a href="login.html">Đăng nhập</a></li>
+                        <li><a href="register.html">Đăng ký</a></li>
+                        <li><a href="profile.html">Tài khoản của tôi</a></li>
+                        <li><a href="orders.html">Lịch sử đơn hàng</a></li>
+                        <li><a href="wishlist.html">Danh sách yêu thích</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên hệ</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh</li>
+                        <li><i class="fas fa-phone"></i> Hotline: 1800-6789</li>
+                        <li><i class="fas fa-envelope"></i> Email: info@pharmacare.com</li>
+                        <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 22:00, Thứ 2 - Chủ nhật</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PharmaCare. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paracetamol 500mg - PharmaCare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product-detail.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00b18f',
+                        'primary-dark': '#009a7b',
+                        'primary-light': '#e6f7f4',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <h1>PharmaCare</h1>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm thuốc, thực phẩm chức năng...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="products.html">Sản phẩm</a></li>
+                        <li><a href="categories.html">Danh mục</a></li>
+                        <li><a href="promotions.html">Khuyến mãi</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </nav>
+
+                <!-- User Actions -->
+                <div class="user-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-btn">Đăng nhập</a>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <div class="mobile-search">
+                    <input type="text" placeholder="Tìm kiếm...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <ul>
+                    <li><a href="products.html">Sản phẩm</a></li>
+                    <li><a href="categories.html">Danh mục</a></li>
+                    <li><a href="promotions.html">Khuyến mãi</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="login.html">Đăng nhập</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Trang chủ</a>
+                    <span>/</span>
+                    <a href="products.html">Sản phẩm</a>
+                    <span>/</span>
+                    <a href="categories.html?category=pain-relief">Thuốc giảm đau, hạ sốt</a>
+                    <span>/</span>
+                    <span>Paracetamol 500mg</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail -->
+        <section class="product-detail">
+            <div class="container">
+                <div class="product-detail-wrapper">
+                    <!-- Product Images -->
+                    <div class="product-images">
+                        <div class="main-image">
+                            <img id="mainImage" src="images/product-1.jpg" alt="Paracetamol 500mg">
+                            <span class="product-discount">-10%</span>
+                        </div>
+                        <div class="thumbnail-images">
+                            <div class="thumbnail active" data-image="images/product-1.jpg">
+                                <img src="images/product-1.jpg" alt="Paracetamol 500mg">
+                            </div>
+                            <div class="thumbnail" data-image="images/product-1-2.jpg">
+                                <img src="images/product-1-2.jpg" alt="Paracetamol 500mg - Hộp">
+                            </div>
+                            <div class="thumbnail" data-image="images/product-1-3.jpg">
+                                <img src="images/product-1-3.jpg" alt="Paracetamol 500mg - Vỉ">
+                            </div>
+                            <div class="thumbnail" data-image="images/product-1-4.jpg">
+                                <img src="images/product-1-4.jpg" alt="Paracetamol 500mg - Chi tiết">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="product-info">
+                        <h1 class="product-title">Paracetamol 500mg</h1>
+                        <div class="product-meta">
+                            <div class="product-sku">Mã sản phẩm: PCM500</div>
+                            <div class="product-brand">Thương hiệu: <a href="#">Dược Hậu Giang</a></div>
+                            <div class="product-availability in-stock">Còn hàng</div>
+                        </div>
+                        <div class="product-rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(124 đánh giá)</span>
+                            <a href="#reviews" class="view-reviews">Xem đánh giá</a>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">31,500₫</span>
+                            <span class="original-price">35,000₫</span>
+                            <span class="discount-badge">-10%</span>
+                        </div>
+                        <div class="product-short-description">
+                            <p>Paracetamol 500mg là thuốc giảm đau, hạ sốt được sử dụng để điều trị các triệu chứng đau nhẹ đến trung bình và sốt. Thuốc có tác dụng giảm đau, hạ sốt nhanh, hiệu quả và an toàn khi sử dụng đúng liều lượng.</p>
+                        </div>
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label>Quy cách đóng gói:</label>
+                                <div class="option-buttons">
+                                    <button class="option-button active" data-value="10">Hộp 10 vỉ x 10 viên</button>
+                                    <button class="option-button" data-value="5">Hộp 5 vỉ x 10 viên</button>
+                                    <button class="option-button" data-value="2">Hộp 2 vỉ x 10 viên</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="quantity-button decrease">-</button>
+                                <input type="number" value="1" min="1" max="99" id="productQuantity">
+                                <button class="quantity-button increase">+</button>
+                            </div>
+                            <button class="btn btn-primary add-to-cart-btn" id="addToCartBtn" data-id="1" data-name="Paracetamol 500mg" data-price="31,500₫" data-image="product-1.jpg" data-category="Thuốc giảm đau, hạ sốt">
+                                <i class="fas fa-shopping-cart"></i> Thêm vào giỏ hàng
+                            </button>
+                            <button class="btn btn-outline buy-now-btn">
+                                <i class="fas fa-bolt"></i> Mua ngay
+                            </button>
+                        </div>
+                        <div class="product-extra-info">
+                            <div class="extra-info-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>Cam kết chính hãng</h4>
+                                    <p>100% sản phẩm chính hãng</p>
+                                </div>
+                            </div>
+                            <div class="extra-info-item">
+                                <i class="fas fa-truck"></i>
+                                <div>
+                                    <h4>Giao hàng nhanh chóng</h4>
+                                    <p>Giao hàng trong 2 giờ tại nội thành</p>
+                                </div>
+                            </div>
+                            <div class="extra-info-item">
+                                <i class="fas fa-exchange-alt"></i>
+                                <div>
+                                    <h4>Đổi trả dễ dàng</h4>
+                                    <p>Đổi trả trong 7 ngày nếu lỗi sản phẩm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Tabs -->
+                <div class="product-tabs">
+                    <div class="tabs-header">
+                        <button class="tab-button active" data-tab="description">Mô tả sản phẩm</button>
+                        <button class="tab-button" data-tab="specifications">Thông số kỹ thuật</button>
+                        <button class="tab-button" data-tab="usage">Hướng dẫn sử dụng</button>
+                        <button class="tab-button" data-tab="reviews">Đánh giá (124)</button>
+                    </div>
+                    <div class="tabs-content">
+                        <div class="tab-pane active" id="description">
+                            <h3>Mô tả sản phẩm</h3>
+                            <div class="tab-content-inner">
+                                <h4>Thành phần</h4>
+                                <p>Mỗi viên nén chứa:</p>
+                                <ul>
+                                    <li>Paracetamol 500mg</li>
+                                    <li>Tá dược vừa đủ 1 viên</li>
+                                </ul>
+
+                                <h4>Công dụng</h4>
+                                <p>Paracetamol 500mg được sử dụng để điều trị các triệu chứng:</p>
+                                <ul>
+                                    <li>Giảm đau nhẹ đến trung bình như đau đầu, đau răng, đau cơ, đau khớp, đau kinh nguyệt</li>
+                                    <li>Hạ sốt trong các trường hợp cảm cúm, nhiễm virus, sau khi tiêm vắc-xin</li>
+                                </ul>
+
+                                <h4>Cơ chế tác dụng</h4>
+                                <p>Paracetamol có tác dụng giảm đau bằng cách ức chế tổng hợp prostaglandin trong hệ thần kinh trung ương và tác dụng hạ sốt thông qua tác động lên trung tâm điều nhiệt ở vùng dưới đồi của não.</p>
+
+                                <h4>Đặc điểm nổi bật</h4>
+                                <ul>
+                                    <li>Tác dụng giảm đau, hạ sốt nhanh, hiệu quả</li>
+                                    <li>An toàn khi sử dụng đúng liều lượng</li>
+                                    <li>Ít tác dụng phụ trên đường tiêu hóa so với các thuốc giảm đau khác</li>
+                                    <li>Phù hợp với nhiều đối tượng bệnh nhân</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="specifications">
+                            <h3>Thông số kỹ thuật</h3>
+                            <div class="tab-content-inner">
+                                <table class="specifications-table">
+                                    <tr>
+                                        <td>Tên sản phẩm</td>
+                                        <td>Paracetamol 500mg</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Hoạt chất chính</td>
+                                        <td>Paracetamol (Acetaminophen)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Hàm lượng</td>
+                                        <td>500mg/viên</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Dạng bào chế</td>
+                                        <td>Viên nén</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Quy cách đóng gói</td>
+                                        <td>Hộp 10 vỉ x 10 viên, Hộp 5 vỉ x 10 viên, Hộp 2 vỉ x 10 viên</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Xuất xứ</td>
+                                        <td>Việt Nam</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nhà sản xuất</td>
+                                        <td>Công ty Cổ phần Dược Hậu Giang</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Số đăng ký</td>
+                                        <td>VD-12345-09</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Hạn sử dụng</td>
+                                        <td>36 tháng kể từ ngày sản xuất</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Điều kiện bảo quản</td>
+                                        <td>Nơi khô ráo, tránh ánh sáng, nhiệt độ không quá 30°C</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="usage">
+                            <h3>Hướng dẫn sử dụng</h3>
+                            <div class="tab-content-inner">
+                                <h4>Liều dùng</h4>
+                                <p><strong>Người lớn và trẻ em trên 12 tuổi:</strong></p>
+                                <ul>
+                                    <li>Liều thông thường: 1-2 viên (500-1000mg) mỗi 4-6 giờ khi cần.</li>
+                                    <li>Không dùng quá 8 viên (4000mg) trong 24 giờ.</li>
+                                    <li>Khoảng cách giữa các lần dùng thuốc không ít hơn 4 giờ.</li>
+                                </ul>
+
+                                <p><strong>Trẻ em từ 6-12 tuổi:</strong></p>
+                                <ul>
+                                    <li>Liều thông thường: 1/2 viên (250mg) mỗi 4-6 giờ khi cần.</li>
+                                    <li>Không dùng quá 4 viên (2000mg) trong 24 giờ.</li>
+                                </ul>
+
+                                <p><strong>Trẻ em dưới 6 tuổi:</strong> Không khuyến cáo sử dụng dạng viên này. Nên sử dụng dạng siro hoặc dạng bào chế phù hợp với lứa tuổi.</p>
+
+                                <h4>Cách dùng</h4>
+                                <ul>
+                                    <li>Uống thuốc với một cốc nước đầy.</li>
+                                    <li>Có thể uống thuốc trong hoặc ngoài bữa ăn.</li>
+                                </ul>
+
+                                <h4>Lưu ý khi sử dụng</h4>
+                                <ul>
+                                    <li>Không dùng thuốc quá liều chỉ định.</li>
+                                    <li>Không dùng thuốc kéo dài quá 5 ngày đối với người lớn hoặc 3 ngày đối với trẻ em nếu không có chỉ định của bác sĩ.</li>
+                                    <li>Không dùng đồng thời với các thuốc khác có chứa paracetamol để tránh nguy cơ quá liều.</li>
+                                    <li>Thận trọng khi sử dụng cho người bệnh gan, thận, người nghiện rượu.</li>
+                                </ul>
+
+                                <h4>Tác dụng phụ</h4>
+                                <p>Khi sử dụng đúng liều, paracetamol ít gây tác dụng phụ. Tuy nhiên, một số tác dụng phụ có thể gặp như:</p>
+                                <ul>
+                                    <li>Buồn nôn, nôn</li>
+                                    <li>Đau bụng</li>
+                                    <li>Phát ban, ngứa</li>
+                                    <li>Quá liều có thể gây tổn thương gan nghiêm trọng</li>
+                                </ul>
+
+                                <h4>Chống chỉ định</h4>
+                                <ul>
+                                    <li>Mẫn cảm với paracetamol hoặc bất kỳ thành phần nào của thuốc</li>
+                                    <li>Bệnh gan nặng</li>
+                                </ul>
+
+                                <div class="warning-box">
+                                    <h4><i class="fas fa-exclamation-triangle"></i> Cảnh báo</h4>
+                                    <p>Quá liều paracetamol có thể gây tổn thương gan nghiêm trọng, thậm chí tử vong. Nếu nghi ngờ quá liều, hãy đến cơ sở y tế gần nhất ngay lập tức.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="reviews">
+                            <h3>Đánh giá từ khách hàng</h3>
+                            <div class="tab-content-inner">
+                                <div class="reviews-summary">
+                                    <div class="reviews-average">
+                                        <div class="average-rating">4.8</div>
+                                        <div class="rating-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                        <div class="total-reviews">124 đánh giá</div>
+                                    </div>
+                                    <div class="reviews-breakdown">
+                                        <div class="rating-bar">
+                                            <span class="rating-level">5 sao</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" style="width: 85%"></div>
+                                            </div>
+                                            <span class="rating-percent">85%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span class="rating-level">4 sao</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" style="width: 10%"></div>
+                                            </div>
+                                            <span class="rating-percent">10%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span class="rating-level">3 sao</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" style="width: 3%"></div>
+                                            </div>
+                                            <span class="rating-percent">3%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span class="rating-level">2 sao</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" style="width: 1%"></div>
+                                            </div>
+                                            <span class="rating-percent">1%</span>
+                                        </div>
+                                        <div class="rating-bar">
+                                            <span class="rating-level">1 sao</span>
+                                            <div class="progress-bar">
+                                                <div class="progress" style="width: 1%"></div>
+                                            </div>
+                                            <span class="rating-percent">1%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="write-review">
+                                    <button class="btn btn-outline write-review-btn">
+                                        <i class="fas fa-pen"></i> Viết đánh giá
+                                    </button>
+                                </div>
+
+                                <div class="review-form" style="display: none;">
+                                    <h4>Đánh giá sản phẩm</h4>
+                                    <form id="reviewForm">
+                                        <div class="form-group">
+                                            <label>Đánh giá của bạn:</label>
+                                            <div class="rating-select">
+                                                <i class="far fa-star" data-rating="1"></i>
+                                                <i class="far fa-star" data-rating="2"></i>
+                                                <i class="far fa-star" data-rating="3"></i>
+                                                <i class="far fa-star" data-rating="4"></i>
+                                                <i class="far fa-star" data-rating="5"></i>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="reviewTitle">Tiêu đề:</label>
+                                            <input type="text" id="reviewTitle" placeholder="Nhập tiêu đề đánh giá">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="reviewContent">Nội dung:</label>
+                                            <textarea id="reviewContent" rows="5" placeholder="Chia sẻ trải nghiệm của bạn về sản phẩm"></textarea>
+                                        </div>
+                                        <div class="form-actions">
+                                            <button type="submit" class="btn btn-primary">Gửi đánh giá</button>
+                                            <button type="button" class="btn btn-outline cancel-review">Hủy</button>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <div class="reviews-list">
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="reviewer-info">
+                                                <div class="reviewer-avatar">
+                                                    <img src="images/avatar-1.jpg" alt="Nguyễn Văn A">
+                                                </div>
+                                                <div>
+                                                    <div class="reviewer-name">Nguyễn Văn A</div>
+                                                    <div class="review-date">15/05/2025</div>
+                                                </div>
+                                            </div>
+                                            <div class="review-rating">
+                                                <div class="rating-stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="review-content">
+                                            <h4 class="review-title">Thuốc hiệu quả, giảm đau nhanh</h4>
+                                            <p>Tôi bị đau đầu do căng thẳng, uống 1 viên sau 30 phút là đỡ hẳn. Thuốc dễ uống, không gây buồn ngủ như một số loại giảm đau khác. Giá cả phải chăng, đóng gói kỹ càng.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="reviewer-info">
+                                                <div class="reviewer-avatar">
+                                                    <img src="images/avatar-2.jpg" alt="Trần Thị B">
+                                                </div>
+                                                <div>
+                                                    <div class="reviewer-name">Trần Thị B</div>
+                                                    <div class="review-date">10/05/2025</div>
+                                                </div>
+                                            </div>
+                                            <div class="review-rating">
+                                                <div class="rating-stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="review-content">
+                                            <h4 class="review-title">Hạ sốt nhanh cho con</h4>
+                                            <p>Con tôi bị sốt sau khi tiêm vắc-xin, cho uống nửa viên là hạ sốt sau 1 tiếng. Rất an tâm khi sử dụng vì đây là sản phẩm của Dược Hậu Giang, uy tín và chất lượng.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="review-item">
+                                        <div class="review-header">
+                                            <div class="reviewer-info">
+                                                <div class="reviewer-avatar">
+                                                    <img src="images/avatar-3.jpg" alt="Lê Văn C">
+                                                </div>
+                                                <div>
+                                                    <div class="reviewer-name">Lê Văn C</div>
+                                                    <div class="review-date">05/05/2025</div>
+                                                </div>
+                                            </div>
+                                            <div class="review-rating">
+                                                <div class="rating-stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="far fa-star"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="review-content">
+                                            <h4 class="review-title">Thuốc tốt nhưng vỉ khó bóc</h4>
+                                            <p>Thuốc có tác dụng giảm đau tốt, tôi thường dùng khi bị đau đầu. Tuy nhiên, vỉ thuốc hơi khó bóc, đôi khi làm vỡ viên thuốc. Mong nhà sản xuất cải thiện bao bì.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="load-more">
+                                        <button class="btn btn-outline load-more-btn">Xem thêm đánh giá</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Related Products -->
+                <div class="related-products">
+                    <h3 class="section-title">Sản phẩm liên quan</h3>
+                    <div class="product-grid" id="relatedProducts">
+                        <!-- Products will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Recently Viewed -->
+                <div class="recently-viewed">
+                    <h3 class="section-title">Sản phẩm đã xem</h3>
+                    <div class="product-grid" id="recentlyViewedProducts">
+                        <!-- Products will be loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PharmaCare</h3>
+                    <p>Nhà thuốc trực tuyến uy tín, cung cấp các sản phẩm chăm sóc sức khỏe chất lượng cao.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Thông tin</h3>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Tài khoản</h3>
+                    <ul>
+                        <li><a href="login.html">Đăng nhập</a></li>
+                        <li><a href="register.html">Đăng ký</a></li>
+                        <li><a href="profile.html">Tài khoản của tôi</a></li>
+                        <li><a href="orders.html">Lịch sử đơn hàng</a></li>
+                        <li><a href="wishlist.html">Danh sách yêu thích</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Liên hệ</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Quận 7, TP. Hồ Chí Minh</li>
+                        <li><i class="fas fa-phone"></i> Hotline: 1800-6789</li>
+                        <li><i class="fas fa-envelope"></i> Email: info@pharmacare.com</li>
+                        <li><i class="fas fa-clock"></i> Giờ làm việc: 8:00 - 22:00, Thứ 2 - Chủ nhật</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PharmaCare. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/product-detail.js"></script>
+</body>
+</html>
